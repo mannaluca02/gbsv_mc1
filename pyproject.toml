@@ -1,0 +1,15 @@
+[project]
+name = "gbsv-mc1"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "ipykernel",
+    "kaggle",
+    "matplotlib",
+    "nbconvert",
+    "opencv-python",
+    "openpyxl",
+    "pandas",
+    "scikit-image",
+    "tinycss2",
+]
